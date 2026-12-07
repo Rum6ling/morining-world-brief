@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T06:28:38.000Z",
+  "edition": "北京时间 12 月 3 日补发版｜重点观察过去约 24 小时",
+  "readMinutes": 20,
+  "overview": [
+    "亚马逊云科技在re:Invent公布面向AI智能体的数据工具，包括Aurora数据库分支、由DuckDB驱动的Athena预览版，以及共享业务语境的AWS Context。性能与成本优势仍待企业实测。",
+    "英伟达再次处于美国国会审查中心。12月2日纳斯达克收跌0.4%，道指上涨0.6%；市场内部分化，不能只用一个指数概括风险偏好。",
+    "伯克希尔·哈撒韦确认沃伦·巴菲特12月1日去世，享年96岁。接下来关注公司既定管理安排，不把悼念声量误读为投资建议。",
+    "Spotify年度回顾上线，Bad Bunny第五次成为平台全球播放量最高艺人。用户分享带来大量社交讨论，榜单仍只反映Spotify平台口径。",
+    "乌克兰官员称基辅和哈尔科夫袭击造成14人死亡；阿联酋退出苏丹问题四方斡旋机制。两场战争中的平民风险和外交进展需要分别追踪。"
+  ],
+  "events": [
+    {
+      "category": "科技｜云与AI",
+      "status": "12月2日AWS发布，部分功能仍为预览",
+      "title": "AWS把数据库和分析工具改造给AI智能体使用",
+      "summary": "亚马逊云科技在re:Invent公布一组数据服务更新。Aurora PostgreSQL数据库分支可给开发者和智能体提供与生产环境隔离的副本；Athena引入DuckDB引擎；AWS Context试图把数据来源、业务定义和权限线索交给智能体共同使用。数据库分支、部分数据集成和Athena新引擎目前仍在预览阶段，企业能否直接使用取决于地区、配额和安全要求。AWS声称部分查询可提速并降低成本，但那是其测试条件下的结果，迁移成本与复杂查询的表现还要由用户验证。",
+      "why": "智能体若频繁查询和改写数据，数据库隔离、查询价格及权限边界会成为企业落地的实际成本。",
+      "uncertainty": "发布和产品状态由AWS确认；性能数字来自供应商，尚非独立的普遍结论。",
+      "sources": [
+        {
+          "name": "AWS官方技术说明",
+          "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+        },
+        {
+          "name": "AWS Athena产品公告",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/"
+        }
+      ]
+    },
+    {
+      "category": "科技金融｜芯片监管",
+      "status": "12月2日国会审查持续，市场收盘已确认",
+      "title": "英伟达面临更严格审查，美股涨跌分化",
+      "summary": "围绕先进芯片出口合规的美国国会质询继续推进，英伟达管理层的表述受到议员追问。是否存在违规销售仍是调查与争议问题，不能凭听证会批评直接认定公司违法。市场把潜在出口限制和管理风险纳入定价。美联社的12月2日收盘数据显示，英伟达下跌，纳斯达克指数跌0.4%，道琼斯工业平均指数涨0.6%，标普500基本持平。约三分之二的标普500成分股当天上涨，说明单个大型科技股足以拖累指数，但并未代表全部股票走弱。",
+      "why": "监管边界同时影响芯片销售、AI基础设施投资和大型科技股估值。",
+      "uncertainty": "议员质疑和调查不是违规结论；单日股价也不能证明未来政策走向。",
+      "sources": [
+        {
+          "name": "美联社国会审查报道",
+          "url": "https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df"
+        },
+        {
+          "name": "美联社12月2日收盘数据",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
+        }
+      ]
+    },
+    {
+      "category": "金融｜伯克希尔",
+      "status": "12月1日公司公告，12月2日持续获全球关注",
+      "title": "巴菲特去世，伯克希尔进入没有他的下一阶段",
+      "summary": "伯克希尔·哈撒韦12月1日发布公告，确认前董事长沃伦·巴菲特去世，享年96岁。公司已于此前完成管理层交接，由格雷格·阿贝尔担任首席执行官。悼念与回顾集中在他长期持有企业、重视现金流和向股东解释决策的习惯，但这些做法不能简化成任何时点都有效的买卖口诀。对伯克希尔股东来说，接下来更具体的问题是大型保险、能源、铁路和投资组合如何在既定治理框架下运作，以及下一次年报如何解释资本配置。",
+      "why": "巴菲特影响了全球个人投资者的语言和习惯，公司的长期治理也因此受到关注。",
+      "uncertainty": "去世与公司职位可由伯克希尔公告确认；市场对其方法和股价影响的评价属于观点。",
+      "sources": [
+        {
+          "name": "伯克希尔·哈撒韦公告",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+        },
+        {
+          "name": "美联社报道",
+          "url": "https://apnews.com/article/92c6eb1c8564b8a5c5d7f9c9a9ced766"
+        }
+      ]
+    },
+    {
+      "category": "娱乐｜流媒体音乐",
+      "status": "Spotify 12月2日发布年度回顾",
+      "title": "Spotify Wrapped上线，Bad Bunny第五次居全球艺人榜首",
+      "summary": "Spotify发布2026年Wrapped，称Bad Bunny今年在平台获得超过195亿次播放，第五次成为其全球播放量最高艺人。年度回顾既是平台榜单，也是用户分享个人听歌习惯的社交产品；它使用的时间窗口和筛选规则会影响个人结果。美联社核对了全球艺人、专辑和歌曲榜单，并指出一些靠前歌曲并非今年发行。讨论“年度代表歌曲”时应记住，这份榜单只覆盖Spotify的使用情况，不能直接等同于全球全部音乐消费或艺术价值排名。",
+      "why": "Wrapped显示流媒体如何把用户数据、艺人营销和社交传播连接起来。",
+      "uncertainty": "播放量与排名来自Spotify自有统计；个人回顾的准确性应按平台说明与个人记录理解。",
+      "sources": [
+        {
+          "name": "Spotify官方年度榜单",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/"
+        },
+        {
+          "name": "Spotify回顾计算说明",
+          "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/"
+        },
+        {
+          "name": "美联社交叉报道",
+          "url": "https://apnews.com/article/spotify-wrapped-2026-3e8fd244f060834e41fb3084fba0d0a8"
+        }
+      ]
+    },
+    {
+      "category": "娱乐｜游戏",
+      "status": "开发团队12月2日公布计划",
+      "title": "《腐烂国度3》定于明年3月开启PC抢先体验",
+      "summary": "开发商Undead Labs宣布，《腐烂国度3》计划于2027年3月2日在Steam抢先体验和Xbox PC Game Preview上线，新发行商为Secret Mode。公告还说，正式版未来会覆盖主机与PC，但没有给出完整上市日期。抢先体验意味着游戏仍会依赖玩家反馈持续更新，不能与完成版划等号。系列社区已有期待，也有人担心提前开放的内容量和稳定性。想购买的玩家可等开发团队公布路线图、价格和实际评测，再决定是否首日加入。",
+      "why": "大型游戏转向持续开发与社区测试的方式，影响玩家预期和发行风险。",
+      "uncertainty": "3月2日是开发团队公布的计划日期，未来仍可能调整；完整版时间尚未公布。",
+      "sources": [
+        {
+          "name": "Undead Labs官方公告",
+          "url": "https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/"
+        },
+        {
+          "name": "PC Gamer报道",
+          "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/"
+        }
+      ]
+    },
+    {
+      "category": "国际｜乌克兰",
+      "status": "12月2日袭击，伤亡数字可能更新",
+      "title": "基辅与哈尔科夫遇袭，乌方称两城至少14人死亡",
+      "summary": "乌克兰官员称，12月2日针对基辅和哈尔科夫的袭击造成至少14人死亡。美联社记者在哈尔科夫汽车站等地点记录了受损和救援场景；乌方称哈尔科夫死亡6人、基辅死亡8人，其他地区也传出伤亡。基辅及其他城市的能源与交通设施在冬季承受持续压力。俄罗斯国防部声称其目标是军事相关基础设施，但这不能消除现场平民遇难的事实。后续需要核对最终伤亡、受损设施和各方对袭击目标的说法。",
+      "why": "平民伤亡与能源中断是这场战争持续产生的直接后果。",
+      "uncertainty": "目前伤亡依据乌方官方与现场报道，搜救完成后可能调整；交战方对目标的说法仍有争议。",
+      "sources": [
+        {
+          "name": "美联社现场报道",
+          "url": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"
+        }
+      ]
+    },
+    {
+      "category": "国际｜苏丹",
+      "status": "12月2日阿联酋外交部公布退出决定",
+      "title": "阿联酋退出苏丹问题四方机制，停火协调再添变数",
+      "summary": "阿联酋外交部宣布立即退出由美国、沙特、埃及和阿联酋组成的苏丹问题四方斡旋机制，理由是各方未能就解决冲突的优先顺序形成充分共识。阿联酋称仍将从机制外支持和平与人道援助。美联社指出，阿联酋被广泛指责支持苏丹快速支援部队，但阿方否认自身介入超出人道范畴；这些指控与反驳需要分开呈现。退出一个谈判框架不代表苏丹停火，也不意味着其他调解渠道已经停止。最迫切的观察点仍是平民能否获得安全通道和物资。",
+      "why": "苏丹战争的人道代价巨大，调解机制变化可能影响短期停火和援助协调。",
+      "uncertainty": "退出决定有阿联酋官方文件；对阿方在战争中角色的指控仍属争议，不能当作法院结论。",
+      "sources": [
+        {
+          "name": "阿联酋外交部声明",
+          "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/12/2/uae-Sudan"
+        },
+        {
+          "name": "美联社背景与回应",
+          "url": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4"
+        }
+      ]
+    },
+    {
+      "category": "国际｜气候",
+      "status": "12月2日发布11月全球温度数据",
+      "title": "11月全球均温异常超过工业化前2℃，刷新月度记录",
+      "summary": "美联社援引欧洲哥白尼气候变化服务的数据称，2026年11月全球平均气温较1850至1900年的估计基线高出约2.05℃，创其月度记录。强厄尔尼诺与人类活动造成的长期变暖叠加，推高了这次异常。一个月跨过2℃并不意味着《巴黎协定》所说的长期全球升温目标已被正式突破，长期目标看多年平均。读者应同时关注热浪、海温和极端降水等具体风险，以及下一批独立数据是否确认异常幅度。",
+      "why": "异常高温可能改变农业、保险、能源与公共卫生系统对极端天气的准备。",
+      "uncertainty": "目前依据哥白尼数据与美联社对科学家的采访；单月数字不代表长期趋势已经达到同一阈值。",
+      "sources": [
+        {
+          "name": "美联社对哥白尼数据的报道",
+          "url": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597"
+        },
+        {
+          "name": "哥白尼气候服务资料",
+          "url": "https://climate.copernicus.eu/news"
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "rank": 1,
+      "topic": "Spotify Wrapped个人回顾刷屏",
+      "where": "Reddit r/spotify与r/popheads的年度回顾讨论串",
+      "context": "用户晒出最常听的艺人、播放时长和新功能，也有人质疑自己的统计。分享帖能证明参与讨论者的体验，不能推断所有账户的数据都准确或错误。",
+      "confidence": "社区讨论可见；编辑排序不等于跨平台热搜排名。"
+    },
+    {
+      "rank": 2,
+      "topic": "Twitch首席执行官宣布将离任",
+      "where": "Twitch官方博客与Reddit r/LivestreamFail讨论串",
+      "context": "Dan Clancy在官方博客说会在继任者到位前继续担任CEO。社区评论对平台未来的推测很多，继任人选和离任原因不能从评论中确定。",
+      "confidence": "离任计划有一手声明；网友猜测不作事实。"
+    },
+    {
+      "rank": 3,
+      "topic": "《腐烂国度3》抢先体验日期引发玩家分歧",
+      "where": "Reddit r/StateOfDecay讨论串",
+      "context": "一些玩家期待新作，也有人担心抢先体验内容尚不完整。正式时间以开发团队公告为准，社区热度不能替代上市后的品质评测。",
+      "confidence": "开发团队公告与原始讨论可核验；观点仅代表该社区。"
+    },
+    {
+      "rank": 4,
+      "topic": "投资社区悼念巴菲特并争论长期持有",
+      "where": "Reddit r/investing与r/ValueInvesting讨论串",
+      "context": "悼念帖围绕耐心、复利和伯克希尔接班展开。引用名言时仍要核对原出处；网友的选股或指数基金建议不构成个人投资建议。",
+      "confidence": "悼念讨论可见；帖文观点不等于市场共识。"
+    },
+    {
+      "rank": 5,
+      "topic": "英伟达听证会和芯片出口争议",
+      "where": "Reddit r/stocks相关讨论串",
+      "context": "网友讨论议员质疑和潜在监管影响，有些留言进一步推断公司已违法。已公开的是国会审查及媒体报道，违法与否不能由讨论区定论。",
+      "confidence": "媒体报道和社区帖子可核验；法律判断仍未确定。"
+    }
+  ],
+  "watchlist": [
+    "AWS新数据工具的正式可用时间、地区覆盖和独立成本测试，尤其留意预览功能的权限隔离。",
+    "英伟达国会听证与出口合规调查是否出现正式文件或监管决定，避免把质询当成裁决。",
+    "伯克希尔后续年报及阿贝尔的资本配置说明，观察治理延续性而非单日股价。",
+    "Spotify对个人回顾统计窗口和新功能的解释，以及Twitch继任者公告。",
+    "乌克兰袭击伤亡更新、苏丹停火协调与哥白尼后续温度数据。"
+  ],
+  "deepReads": [
+    {
+      "title": "AWS关于智能体数据工具的技术说明",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "reason": "看清哪些功能已推出、哪些还在预览，以及性能数字的测试边界。"
+    },
+    {
+      "title": "伯克希尔·哈撒韦关于巴菲特的公告",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "reason": "用公司原始文件确认消息、职位安排和后续纪念计划。"
+    },
+    {
+      "title": "美联社对苏丹四方机制变化的报道",
+      "url": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4",
+      "reason": "把阿联酋官方说法、各方指控与停火实际进展区分开。"
+    }
+  ]
+}
